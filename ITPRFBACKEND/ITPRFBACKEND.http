@@ -1,0 +1,6 @@
+@ITPRFBACKEND_HostAddress = http://localhost:5195
+
+GET {{ITPRFBACKEND_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
